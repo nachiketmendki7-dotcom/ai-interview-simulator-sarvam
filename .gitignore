@@ -1,6 +1,8 @@
-venv/
 __pycache__/
-*.pyc
-.streamlit/secrets.toml
+*.py[cod]
+venv/
+.venv/
 .env
 .streamlit/secrets.toml
+interview_history.db
+.DS_Store
